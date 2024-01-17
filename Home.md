@@ -1,0 +1,1 @@
+Modular Systems implements multi-block (Cuboid) structures that inherit various properties based on what they're constructed out of. The theme and design of Modular Systems is modularity, which means each system in the mod is independent from each other. In the configuration file you can even choose which systems to enable or disable in-game.
